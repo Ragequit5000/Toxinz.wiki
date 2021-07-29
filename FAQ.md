@@ -1,0 +1,1 @@
+There hasn't been any questions yet, but message me on Discord (Ràgèqûît#4989) and ask me if you have anything!

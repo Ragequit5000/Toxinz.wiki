@@ -1,6 +1,6 @@
 Commands:
 
-Cloudz has some moderation, and fun commands! 
+Toxinz has some moderation, and fun commands! 
 
 Here they are:
 
